@@ -6,10 +6,13 @@ alias phone-mount="sshfs -p 1234 root@100.79.93.114:/storage/emulated/0/Music ~/
 alias ff="fastfetch -c examples/25.jsonc"
 
 alias ai-integrate="appimage-integrate.sh"
-alias ai-update="appimageupdatetool"
+
+ai-update() {
+  appimageupdatetool -Or "$@"
+}
 
 dl-music() {
-    yt-dlp --restrict-filenames -x --audio-format mp3 --add-metadata --embed-thumbnail --no-playlist --ffmpeg-location=/usr/bin/ffmpeg "$@"
+  yt-dlp --restrict-filenames -x --audio-format mp3 --add-metadata --embed-thumbnail --no-playlist --ffmpeg-location=/usr/bin/ffmpeg "$@"
 }
 
 run-portable() {

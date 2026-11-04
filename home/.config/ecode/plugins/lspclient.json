@@ -1,0 +1,29 @@
+{
+  "config": {
+    "breadcrumb_height": "20dp",
+    "breadcrumb_navigation": true,
+    "disable_semantic_highlighting_lang": [],
+    "hover_delay": "1s",
+    "semantic_highlighting": true,
+    "server_close_after_idle_time": "1m",
+    "silent": false,
+    "trim_logs": false
+  },
+  "keybindings": {
+    "lsp-format-range": "alt+shift+f",
+    "lsp-go-to-declaration": "",
+    "lsp-go-to-definition": "f2",
+    "lsp-go-to-implementation": "shift+f2",
+    "lsp-go-to-type-definition": "",
+    "lsp-memory-usage": "",
+    "lsp-plugin-restart": "",
+    "lsp-refresh-semantic-highlighting": "",
+    "lsp-rename-symbol-under-cursor": "mod+shift+r",
+    "lsp-show-document-symbols": "mod+shift+l",
+    "lsp-switch-header-source": "",
+    "lsp-symbol-code-action": "alt+return",
+    "lsp-symbol-info": "f1",
+    "lsp-symbol-references": "mod+shift+u"
+  },
+  "servers": []
+}

@@ -1,0 +1,9 @@
+{
+  "config": {
+    "auto_format_on_save": true
+  },
+  "formatters": [],
+  "keybindings": {
+    "format-doc": "alt+f"
+  }
+}

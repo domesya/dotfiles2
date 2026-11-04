@@ -1,0 +1,16 @@
+{
+  "config": {
+    "diff_gutter": false,
+    "diff_gutter_debounce_delay": "750ms",
+    "filetree_highlight_changes": true,
+    "filetree_highlight_style_color": "var(--font-highlight)",
+    "silent": true,
+    "status_recurse_submodules": true,
+    "statusbar_display_branch": true,
+    "statusbar_display_modifications": true,
+    "ui_refresh_frequency": "5s"
+  },
+  "keybindings": {
+    "git-blame": "alt+shift+b"
+  }
+}

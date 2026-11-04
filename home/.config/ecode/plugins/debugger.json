@@ -1,0 +1,21 @@
+{
+  "config": {
+    "fetch_globals": false,
+    "fetch_registers": false,
+    "load_vscode_launch_config": true,
+    "silent": true
+  },
+  "dap": [],
+  "keybindings": {
+    "debugger-breakpoint-enable-toggle": "mod+f9",
+    "debugger-breakpoint-toggle": "f9",
+    "debugger-continue-interrupt": "f5",
+    "debugger-start": "",
+    "debugger-start-stop": "mod+f5",
+    "debugger-step-into": "f11",
+    "debugger-step-out": "shift+f11",
+    "debugger-step-over": "f10",
+    "debugger-stop": "",
+    "toggle-status-app-debugger": "alt+6"
+  }
+}

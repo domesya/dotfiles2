@@ -1,0 +1,15 @@
+{
+  "config": {
+    "delay_time": "500ms",
+    "disable_languages": [],
+    "disable_lsp_languages": [],
+    "enable_error_lens": true,
+    "enable_lsp_diagnostics": true,
+    "goto_ignore_warnings": false
+  },
+  "keybindings": {
+    "linter-go-to-next-error": "mod+shift+n",
+    "linter-go-to-previous-error": "mod+shift+alt+n"
+  },
+  "linters": []
+}

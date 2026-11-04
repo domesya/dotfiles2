@@ -1,0 +1,10 @@
+{
+  "config": {
+    "delay_time": "500ms"
+  },
+  "keybindings": {
+    "spellchecker-fix-typo": "alt+shift+return",
+    "spellchecker-go-to-next-error": "",
+    "spellchecker-go-to-previous-error": ""
+  }
+}

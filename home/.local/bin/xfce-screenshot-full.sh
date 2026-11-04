@@ -1,3 +1,3 @@
 #!/bin/sh
-export PATH="$PATH:$HOME/.local/bin"
+[ -f "$HOME/.local/bin/script-commons" ] && . "$HOME/.local/bin/script-commons"
 xfce4-screenshooter -f -o "satty --filename"

@@ -1,0 +1,29 @@
+{
+  "config": {
+    "load_vscode_snippets": true,
+    "max_label_characters": 100,
+    "max_signature_helper_width": "90%",
+    "max_suggestion_documentation_width": "100%",
+    "signature_help_documentation": true,
+    "signature_help_multi_line": true,
+    "suggestion_documentation": true,
+    "suggestions_syntax_highlight": true
+  },
+  "keybindings": {
+    "autocomplete-close-signature-help": "escape",
+    "autocomplete-close-suggestion": "escape",
+    "autocomplete-first-suggestion": "home",
+    "autocomplete-from-current-doc-symbols": "",
+    "autocomplete-last-suggestion": "end",
+    "autocomplete-next-signature-help": "down",
+    "autocomplete-next-suggestion": "down",
+    "autocomplete-next-suggestion-page": "pagedown",
+    "autocomplete-pick-suggestion": "tab",
+    "autocomplete-pick-suggestion-alt": "enter",
+    "autocomplete-pick-suggestion-alt-2": "return",
+    "autocomplete-prev-signature-help": "up",
+    "autocomplete-prev-suggestion": "up",
+    "autocomplete-prev-suggestion-page": "pageup",
+    "autocomplete-update-suggestions": "mod+space"
+  }
+}
