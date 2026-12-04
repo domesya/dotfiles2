@@ -34,8 +34,8 @@ _comp_options+=(globdots)		# Include hidden files.
 . "${_data_dir}/zsh/zsh-autosuggestions/zsh-autosuggestions.zsh"
 . "${_data_dir}/zsh/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh"
 
-[ -f "${_config_dir}/shell/profile" ] && . "${_config_dir}/shell/profile" || >&2 echo "loading profile failed" 
-[ -f "${_config_dir}/shell/aliases" ] && . "${_config_dir}/shell/aliases" || >&2 echo "loading aliases failed"
-[ -f "${_config_dir}/zsh/.zprofile" ] && . "${_config_dir}/zsh/.zprofile" || >&2 echo "loading zprofile failed"
+[ -f "${_config_dir}/shell/profile" ] && . "${_config_dir}/shell/profile" || echo "loading profile failed" 
+[ -f "${_config_dir}/shell/aliases" ] && . "${_config_dir}/shell/aliases" || echo "loading aliases failed"
+[ -f "${_config_dir}/zsh/.zprofile" ] && . "${_config_dir}/zsh/.zprofile" || echo "loading zprofile failed"
 
 eval "$(starship init zsh)"

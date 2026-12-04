@@ -1,4 +1,6 @@
-#!/usr/bin/env bash
+#!/bin/sh
+
+export PATH="$PATH:${HOME}/.local/bin"
 
 # Automatically gets the monitor name under the cursor/focused display
 TARGET_OUTPUT=$(slurp -p -b 00000000 -f "%o")
