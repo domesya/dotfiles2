@@ -5,14 +5,14 @@ alias ff="fastfetch -c examples/25.jsonc"
 
 alias ai-integrate="appimage-integrate.sh"
 
-ai-update() {
+ai_update() {
   appimageupdatetool -Or "$@"
 }
 
-dl-music() {
+dl_music() {
   yt-dlp --restrict-filenames -x --audio-format mp3 --add-metadata --embed-thumbnail --no-playlist --ffmpeg-location=/usr/bin/ffmpeg "$@"
 }
 
-dl-music-playlist() {
+dl_music_playlist() {
 	yt-dlp --restrict-filenames -x --audio-format mp3 --add-metadata --embed-thumbnail --ffmpeg-location=/usr/bin/ffmpeg "$@"
 }
