@@ -3,6 +3,7 @@
 export PATH="$PATH:$HOME/.local/bin"
 
 xautolock -time 10 -locker "slock" -detectsleep &
+abdownloadmanager --background &
 /usr/libexec/polkit-mate-authentication-agent-1 &
 dunst &
 sh "$HOME/.screenlayout/1.sh" &

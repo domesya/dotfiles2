@@ -200,7 +200,7 @@
 # HibernateCommand="test -e /run/systemd/system && systemctl hibernate || loginctl hibernate"
 
 #  Hide window borders if window is maximized.
-# HideBordersMaximized=0 # 0/1
+HideBordersMaximized=1 # 0/1
 
 #  Hide title bar when maximized.
 # HideTitleBarWhenMaximized=0 # 0/1
@@ -413,7 +413,7 @@ KeySysWorkspace4TakeWin="Super+Shift+4"
 # KeyWinArrangeW="Ctrl+Alt+KP_Left"
 
 #  Closes the active window.
-# KeyWinClose="Alt+F4"
+KeyWinClose="Super+Shift+C"
 
 #  Maximizes the active window without borders.
 # KeyWinFullscreen="Alt+F11"
@@ -425,7 +425,7 @@ KeySysWorkspace4TakeWin="Super+Shift+4"
 # KeyWinLower="Alt+F3"
 
 #  Maximizes the active window with borders.
-# KeyWinMaximize="Alt+F10"
+KeyWinMaximize="Super+Prior"
 
 #  Maximizes the active window horizontally.
 # KeyWinMaximizeHoriz=""
@@ -437,7 +437,7 @@ KeySysWorkspace4TakeWin="Super+Shift+4"
 # KeyWinMenu="Alt+space"
 
 #  Iconifies the active window.
-# KeyWinMinimize="Alt+F9"
+KeyWinMinimize="Super+Next"
 
 #  Starts movement of the active window.
 # KeyWinMove="Alt+F7"

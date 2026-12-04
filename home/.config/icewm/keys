@@ -33,6 +33,6 @@ key "XF86HomePage"          xdg-open about:blank
 key "XF86Search"            xdg-open https://www.google.com
 key "XF86Eject"             eject
 key "XF86Calculator"        /bin/sh -c "gnome-calculator || xcalc || ( type bc >/dev/null 2>&1 && /usr/bin/xterm -e bc -l)"
-key "XF86AudioPlayPause"	playerctl play-pause
+key "XF86AudioPlay"			playerctl play-pause
 
 switchkey "Super+p"         icewm-menu-xrandr
