@@ -18,6 +18,8 @@ key "Super+KP_Add"          /var/home/domes/.local/bin/raise-volume.sh
 key "Super+Return"			/var/home/domes/.local/bin/rtty
 key "Super+r"				/var/home/domes/.local/bin/rofi -show run
 
+key "Super+l"				slock
+
 # "Multimedia key" bindings for Xorg. Gather the keycodes of your
 # advanced function keys by watching the output of the xev command
 # whilst pressing those keys and map those symbols using xmodmap.
