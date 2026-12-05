@@ -254,10 +254,10 @@ HideBordersMaximized=1 # 0/1
 # KeySysSwitchClass="Alt+grave"
 
 #  Works like KeySysSwitchNext but moving in the opposite direction.
-# KeySysSwitchLast="Alt+Shift+Tab"
+KeySysSwitchLast="Super+Shift+Tab"
 
 #  Opens the QuickSwitch popup and/or moves the selector in the QuickSwitch popup.
-# KeySysSwitchNext="Alt+Tab"
+KeySysSwitchNext="Super+Tab"
 
 #  Tiles all windows from top to bottom maximized horizontally.
 # KeySysTileHorizontal="Alt+Shift+F3"
@@ -275,10 +275,10 @@ HideBordersMaximized=1 # 0/1
 # KeySysWinMenu="Shift+Esc"
 
 #  Give focus to the next window and raise it.
-# KeySysWinNext="Alt+Esc"
+KeySysWinNext="Super+v"
 
 #  Give focus to the previous window and raise it.
-# KeySysWinPrev="Alt+Shift+Esc"
+KeySysWinPrev="Super+c"
 
 #  Opens the IceWM system window list in the center of the screen.
 # KeySysWindowList="Alt+Ctrl+Esc"

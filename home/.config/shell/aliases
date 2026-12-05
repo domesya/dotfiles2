@@ -3,7 +3,7 @@ alias ls="eza --group-directories-first"
 
 alias ff="fastfetch -c examples/25.jsonc"
 
-alias ai-integrate="appimage-integrate.sh"
+alias ai_integrate="appimage-integrate.sh"
 
 ai_update() {
   appimageupdatetool -Or "$@"
