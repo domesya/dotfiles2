@@ -17,8 +17,9 @@ key "Super+KP_Add"          /var/home/domes/.local/bin/raise-volume.sh
 
 key "Super+Return"			/var/home/domes/.local/bin/rtty
 key "Super+r"				/var/home/domes/.local/bin/rofi -show run
+key "Super+Space"			/var/home/domes/.local/bin/rofi -show drun
 
-key "Super+l"				slock
+key "Super+l"				i3lock -c 000000
 
 key "Super+Print"			/var/home/domes/.local/bin/xfce-screenshot-current.sh
 key "Super+Shift+Print"		/var/home/domes/.local/bin/xfce-screenshot-region.sh

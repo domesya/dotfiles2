@@ -33,9 +33,9 @@ opacity = 0.95
 # normal = { family = "JetBrains Mono Nerd Font" }
 # normal = { family = "bitbuntufull-ttf" }
 # normal = { family = "progsole" }
-normal = { family = "progsole-ttf" }
+#normal = { family = "progsole-ttf" }
 # normal = { family = "progsole-1.5x" }
-
+normal = { family = "Liberation Mono" }
 # normal = { family = "kakwafont" }
 # normal = { family = "envypn" }
 #normal = { family = "Inconsolata Nerd Font" }
@@ -43,15 +43,15 @@ normal = { family = "progsole-ttf" }
 # normal = { family = "gbjve" }
 
 # size = 32.0
-size = 18.0
+size = 8.0
 
 [terminal]
 shell = { 
     program = "/usr/bin/zsh", 
     args = [
       "-c",
-    #  #"zellij attach --create fumo",
-      "~/.local/bin/rmux attach-session -t fumo 2>/dev/null || ~/.local/bin/rmux new-session -s fumo"
+      "zellij attach --create fumo",
+    #  "~/.local/bin/rmux attach-session -t fumo 2>/dev/null || ~/.local/bin/rmux new-session -s fumo"
     ] 
 }
 
