@@ -48,11 +48,11 @@ size = 8.0
 [terminal]
 shell = { 
     program = "/usr/bin/zsh", 
-    args = [
-      "-c",
-      "zellij attach --create fumo",
+    #args = [
+    #  "-c",
+    #  "zellij attach --create fumo",
     #  "~/.local/bin/rmux attach-session -t fumo 2>/dev/null || ~/.local/bin/rmux new-session -s fumo"
-    ] 
+    #] 
 }
 
 [keyboard]

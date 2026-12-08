@@ -10,3 +10,4 @@ copyq &
 blueman-applet &
 sh "$HOME/.screenlayout/1.sh" &
 nitrogen --restore &
+conky &
