@@ -326,91 +326,91 @@ KeySysWorkspace4="Super+4"
 KeySysWorkspace4TakeWin="Super+Shift+4"
 
 #  Goes to workspace 5.
-# KeySysWorkspace5="Alt+Ctrl+5"
+KeySysWorkspace5=""
 
 #  Takes the active window to workspace 5.
-# KeySysWorkspace5TakeWin="Alt+Ctrl+Shift+5"
+KeySysWorkspace5TakeWin=""
 
 #  Goes to workspace 6.
-# KeySysWorkspace6="Alt+Ctrl+6"
+KeySysWorkspace6=""
 
 #  Takes the active window to workspace 6.
-# KeySysWorkspace6TakeWin="Alt+Ctrl+Shift+6"
+KeySysWorkspace6TakeWin=""
 
 #  Goes to workspace 7.
-# KeySysWorkspace7="Alt+Ctrl+7"
+KeySysWorkspace7=""
 
 #  Takes the active window to workspace 7.
-# KeySysWorkspace7TakeWin="Alt+Ctrl+Shift+7"
+KeySysWorkspace7TakeWin=""
 
 #  Goes to workspace 8.
-# KeySysWorkspace8="Alt+Ctrl+8"
+KeySysWorkspace8=""
 
 #  Takes the active window to workspace 8.
-# KeySysWorkspace8TakeWin="Alt+Ctrl+Shift+8"
+KeySysWorkspace8TakeWin=""
 
 #  Goes to workspace 9.
-# KeySysWorkspace9="Alt+Ctrl+9"
+KeySysWorkspace9=""
 
 #  Takes the active window to workspace 9.
-# KeySysWorkspace9TakeWin="Alt+Ctrl+Shift+9"
+KeySysWorkspace9TakeWin=""
 
 #  Goes to the previous workspace.
-# KeySysWorkspaceLast="Alt+Ctrl+Down"
+KeySysWorkspaceLast=""
 
 #  Takes the active window to the previous workspace.
-# KeySysWorkspaceLastTakeWin="Alt+Ctrl+Shift+Down"
+KeySysWorkspaceLastTakeWin=""
 
 #  Goes one workspace to the right.
-# KeySysWorkspaceNext="Alt+Ctrl+Right"
+KeySysWorkspaceNext="Super+Ctrl+Right"
 
 #  Takes the active window one workspace to the right.
-# KeySysWorkspaceNextTakeWin="Alt+Ctrl+Shift+Right"
+KeySysWorkspaceNextTakeWin="Super+Ctrl+Shift+Right"
 
 #  Goes one workspace to the left.
-# KeySysWorkspacePrev="Alt+Ctrl+Left"
+KeySysWorkspacePrev="Super+Ctrl+Left"
 
 #  Takes the active window one workspace to the left.
-# KeySysWorkspacePrevTakeWin="Alt+Ctrl+Shift+Left"
+KeySysWorkspacePrevTakeWin="Super+Ctrl+Shift+Left"
 
 #  Move the Task Bar button of the current window right.
-# KeyTaskBarMoveNext=""
+KeyTaskBarMoveNext=""
 
 #  Move the Task Bar button of the current window left.
-# KeyTaskBarMovePrev=""
+KeyTaskBarMovePrev=""
 
 #  Switch to the next window in the Task Bar.
-# KeyTaskBarSwitchNext=""
+KeyTaskBarSwitchNext=""
 
 #  Switch to the previous window in the Task Bar.
-# KeyTaskBarSwitchPrev=""
+KeyTaskBarSwitchPrev=""
 
 #  Moves the active window to the top middle of the screen.
-# KeyWinArrangeC="Ctrl+Alt+KP_Begin"
+KeyWinArrangeC=""
 
 #  Moves the active window to the middle right of the screen.
-# KeyWinArrangeE="Ctrl+Alt+KP_Right"
+KeyWinArrangeE=""
 
 #  Moves the active window to the top middle of the screen.
-# KeyWinArrangeN="Ctrl+Alt+KP_Up"
+KeyWinArrangeN=""
 
 #  Moves the active window to the top right of the screen.
-# KeyWinArrangeNE="Ctrl+Alt+KP_Prior"
+KeyWinArrangeNE=""
 
 #  Moves the active window to the top left corner of the screen.
-# KeyWinArrangeNW="Ctrl+Alt+KP_Home"
+KeyWinArrangeNW=""
 
 #  Moves the active window to the bottom middle of the screen.
-# KeyWinArrangeS="Ctrl+Alt+KP_Down"
+KeyWinArrangeS=""
 
 #  Moves the active window to the bottom right of the screen.
-# KeyWinArrangeSE="Ctrl+Alt+KP_Next"
+KeyWinArrangeSE=""
 
 #  Moves the active window to the bottom left of the screen.
-# KeyWinArrangeSW="Ctrl+Alt+KP_End"
+KeyWinArrangeSW=""
 
 #  Moves the active window to the middle left of the screen.
-# KeyWinArrangeW="Ctrl+Alt+KP_Left"
+KeyWinArrangeW=""
 
 #  Closes the active window.
 KeyWinClose="Super+Shift+C"
