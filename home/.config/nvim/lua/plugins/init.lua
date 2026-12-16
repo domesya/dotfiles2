@@ -64,7 +64,7 @@ return {
     opts = function(_, opts)
       -- Disable automatic popup on keystrokes
       opts.completion = {
-        autocomplete = false,
+        -- autocomplete = false,
       }
 
       return opts
