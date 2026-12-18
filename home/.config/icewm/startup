@@ -7,6 +7,7 @@ abdownloadmanager --background &
 /usr/libexec/polkit-mate-authentication-agent-1 &
 dunst &
 copyq &
+nm-applet &
 blueman-applet &
 sh "$HOME/.screenlayout/1.sh" &
 nitrogen --restore &
